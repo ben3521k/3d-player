@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">StereoView</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_player">Player</string>
+    <string name="nav_sources">Sources</string>
+    <string name="nav_calibrate">Calibrate</string>
+    <string name="mode_parallel">Parallel</string>
+    <string name="mode_cross_eyed">Cross-Eyed</string>
+    <string name="mode_mono">Mono 2D</string>
+    <string name="mode_anaglyph">Anaglyph</string>
+    <string name="format_sbs">Side-by-Side</string>
+    <string name="format_ou">Over-Under</string>
+    <string name="format_dual">Dual Stream</string>
+    <string name="format_depth">2D + Depth</string>
+    <string name="format_demo">Demo Pattern</string>
+    <string name="cd_play">Play video</string>
+    <string name="cd_pause">Pause video</string>
+    <string name="cd_rewind">Rewind 10 seconds</string>
+    <string name="cd_forward">Forward 10 seconds</string>
+    <string name="cd_mute">Mute audio</string>
+    <string name="cd_unmute">Unmute audio</string>
+    <string name="cd_fullscreen">Toggle fullscreen</string>
+    <string name="cd_pip">Enter Picture-in-Picture</string>
+    <string name="cd_guides">Toggle fusion calibration guides</string>
+    <string name="cd_calibrate">Open stereo calibration</string>
+    <string name="cd_swap_eyes">Swap left and right eyes</string>
+    <string name="cd_reset">Reset calibration</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_lock">Lock player controls</string>
+    <string name="cd_speed">Playback speed</string>
+    <string name="guide_instruction_level">Hold device level</string>
+    <string name="guide_instruction_distance">Arm\'s length viewing</string>
+    <string name="guide_instruction_focus">Relax focus past screen</string>
+    <string name="guide_instruction_overlap">Merge markers into 3 panels</string>
+</resources>
